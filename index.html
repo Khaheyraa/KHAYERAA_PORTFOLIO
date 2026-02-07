@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <div>
+            <a href="#about">
+                <button class="button">About</button>
+            </a>
+            <a href="#experience">
+                <button class="button">Experience</button>
+            </a>
+            <a href="#skills">
+                <button class="button">Skills</button>
+            </a>
+            <a href="#projects">
+                <button class="button">Projects</button>
+            </a>
+            <a href="#certifications">
+                <button class="button">Certifications</button>
+            </a>
+            <a href="#contanct">
+                <button class="button">Contact</button>
+            </a>
+        </div>
+    </header>
+
+
+    <main>
+        <section id="about">
+            <h1>Khaheyraa SVECW</h1>
+            <img src="images/myPic.jpg" alt="A photo of me">
+            <p>I am a passionate web developer focusing on front-end technologies, with hands-on experience in HTML, CSS, JavaScript, Bootstrap, and React.</p>
+            <p>I am currently pursuing my B.Tech at <em>Shri Vishnu Engineering College for Women, Bhimavaram</em> and actively working on real-world projects to strengthen my coding and problem-solving skills.</p>
+            <p>I have completed multiple projects including a Portfolio website and a Django-based exam tracker, demonstrating my ability to design, develop, and deploy user-friendly web applications.</p>
+            <p>I am eager to contribute to a dynamic organization, continuously learn, and grow as a professional developer.</p>
+            <p>You can <strong>Click Here</strong> to check out my projects and skills in HTML, CSS, JavaScript, Python, Django, and more.</p>
+
+        </section>
+
+        <section id="experience">
+            <h1>Experience</h1>
+            <p><strong>APSSDC-Summer Online Internship Program</strong></p>
+            <p><em>Intern | May 2025 - July 2025 | Bhimavaram, India</em></p>
+            <ul>
+                <li>Completed internship training under Andhra Pradesh State Skill Development Corporation (APSSDC).</li>
+                <li>Gained practical exposure to software development concepts and industry practices.</li>
+                <li>Worked on strengthening problem-solving, coding, and real-world project skills.</li>
+                <li>Enhanced understanding of programming fundamentals and technical tools.</li>
+            </ul>
+        </section>
+
+
+        <section id="skills">
+            <h1>My Skills</h1>
+            <ol>
+                <li>Languages like C,Python,Java</li>
+                <li>HTML & CSS</li>
+                <li>JavaScript Basics</li>
+                <li>Andriod development like Flutter,Dart</li>
+                <li>AWS Services</li>
+                <li>SQL & Databases</li>
+                <li>Django Basics</li>
+            </ol>
+        </section>
+
+        <section id="projects">
+            <h1>My Projects</h1>
+            <table border="1">
+                <tr>
+                    <th>Project</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Portfolio Website</td>
+                    <td>Built a Portfolio website using HTML, CSS, and JavaScript showcasing my skills, experience, projects and certications.</td>
+                </tr>
+                <tr>
+                    <td>HACKERRANK PLAGIARISM CHECK Python Selenium | Fast API | ML</td>
+                    <td>Web Scraping in used to fetch the latest attempts of the users.</td>
+                </tr>
+                <tr>
+                    <td>Deadline Buddy</td>
+                    <td>Django project that tracks upcoming exams and provides motivational study tips.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="certifications">
+            <h1>Certifications</h1>
+            <ul>
+                <li>Summer Internship in AWS CLOUD COMPUTING- DEVOPS  - By APSSDC</li>
+                <li>AWS Vs Azure Vs GCP - By Great Learning</li>
+                <li>AWS Cloud Practitioner Essentials - By AWS Training and Certification Academy</li>
+                <li>Software Development Concepts - By Infosys Springboard</li>
+                <li>DSA Java - By Apna College</li>
+                <li>Python Foundation - By Infosys Springboard</li>
+                <li>Python DSA - By Infosys Springboard</li>
+            </ul>
+
+            <div class="cert-images">
+                <img src="images/apssdc-intern.jpg" alt="APSSDC Internship">
+                <img src="images/cloud.jpg" alt="AWS Cloud Certificate">
+                <img src="images/aws-azure-gcp.jpg" alt="Aws Azure GCP">
+                <img src="images/sdc.jpg" alt="Software Devlopment Concepts">
+                <img src="images/java-dsa.jpg" alt="Java dsa Certificate">
+                <img src="images/pythonfoundation.jpg" alt="Python Certificate">
+                <img src="images/python-dsa.jpg" alt="Python dsa">
+            </div>
+        </section>
+
+
+
+        <section id="contanct">
+            <h1>Contact Me</h1>
+            <p>Feel free to get in touch using the form below:</p>
+            <form action="">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name">
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email">
+                </div>
+
+                <div>
+                    <b>Choose your gender:</b>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </div>
+
+                <div>
+                    <b>Select your interests:</b>
+                    <input type="checkbox" id="coding" value="coding">
+                    <label for="coding">Coding</label>
+                    <input type="checkbox" id="reading" value="reading">
+                    <label for="reading">Reading</label>
+                    <input type="checkbox" id="webdesign" value="webdesign">
+                    <label for="webdesign">Web Design</label>
+                </div>
+
+                <div>
+                    <label for="bio">Bio (up to 200 characters):</label>
+                    <input type="text" id="bio">
+                </div>
+                
+                <div>
+                    <button type="submit" class="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <a href="#">
+        <button class="fixedButton">TOP</button>
+    </a>
+
+    <footer>
+       <p>© 2024 My Portfolio</p> 
+    </footer>
+</body>
+</html>
